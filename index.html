@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Rohail Kamran</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <meta name="description" content="">
+  <meta name="keywords" content="html, css, javascript, jquery">
+  <meta name="author" content="">
+
+  <link rel="stylesheet" href="css/vendor/icomoon/style.css">
+  <link rel="stylesheet" href="css/vendor/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/vendor/animate.min.css">
+  <link rel="stylesheet" href="css/vendor/aos.css">
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/vendor/jquery.fancybox.min.css">
+
+  <style>
+    .chatbot {
+      background-color: #121212;
+      /* Dark background for a sleek look */
+      border: 1px solid #1e1e1e;
+      /* Subtle border */
+      padding: 20px;
+      border-radius: 15px;
+      /* Rounded corners for a modern feel */
+      max-width: 600px;
+      margin: 0 auto;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+      /* Subtle shadow */
+    }
+
+    #chatbox {
+      height: 300px;
+      overflow-y: auto;
+      padding: 15px;
+      border: 1px solid #1e1e1e;
+      border-radius: 10px;
+      background: #181818;
+      /* Slightly lighter black for contrast */
+      color: #e0e0e0;
+      /* Light text for readability */
+      font-family: 'Roboto Mono', monospace;
+      /* Futuristic font */
+      font-size: 14px;
+      scrollbar-width: thin;
+      scrollbar-color: #444 #181818;
+    }
+
+    #chatbox::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    #chatbox::-webkit-scrollbar-thumb {
+      background: #444;
+      /* Sleek scrollbar */
+      border-radius: 5px;
+    }
+
+    #chatbox .message {
+      margin-bottom: 10px;
+    }
+
+    #chatbox .message.user {
+      text-align: right;
+      color: #4caf50;
+      /* Futuristic green for user messages */
+      font-weight: bold;
+    }
+
+    #chatbox .message.assistant {
+      text-align: left;
+      color: #03a9f4;
+      /* Futuristic blue for assistant messages */
+      font-weight: bold;
+    }
+
+    #chat-form {
+      display: flex;
+      margin-top: 15px;
+    }
+
+    #user-input {
+      flex: 1;
+      padding: 12px;
+      border: 1px solid #1e1e1e;
+      border-radius: 10px;
+      background-color: #1e1e1e;
+      /* Matches the theme */
+      color: #e0e0e0;
+      font-family: 'Roboto Mono', monospace;
+      font-size: 14px;
+    }
+
+    #user-input::placeholder {
+      color: #757575;
+      /* Subtle placeholder text */
+    }
+
+    #chat-form button {
+      padding: 12px 20px;
+      margin-left: 10px;
+      border: none;
+      background-color: #03a9f4;
+      /* Bright blue futuristic button */
+      color: #fff;
+      border-radius: 10px;
+      cursor: pointer;
+      font-family: 'Roboto Mono', monospace;
+      font-size: 14px;
+      transition: background-color 0.3s ease;
+    }
+
+    #chat-form button:hover {
+      background-color: #0288d1;
+      /* Darker blue on hover */
+    }
+  </style>
+
+  <!-- Theme Style -->
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body data-spy="scroll" data-target=".site-nav-target" data-offset="200">
+
+  <nav class="unslate_co--site-mobile-menu">
+    <div class="close-wrap d-flex">
+      <a href="#" class="d-flex ml-auto js-menu-toggle">
+        <span class="close-label"></span>
+        <div class="close-times">
+          <span class="bar1"></span>
+          <span class="bar2"></span>
+        </div>
+      </a>
+    </div>
+    <div class="site-mobile-inner"></div>
+  </nav>
+
+
+  <div class="unslate_co--site-wrap">
+
+    <div class="unslate_co--site-inner">
+
+      <div class="lines-wrap">
+        <div class="lines-inner">
+          <div class="lines"></div>
+        </div>
+      </div>
+      <!-- END lines -->
+
+      <nav class="unslate_co--site-nav site-nav-target">
+
+        <div class="container">
+
+          <div class="row align-items-center justify-content-between text-left">
+            <div class="col-md-5 text-right">
+              <ul class="site-nav-ul js-clone-nav text-left d-none d-lg-inline-block">
+                <li><a href="#home-section" class="nav-link">Home</a></li>
+                <li><a href="#about-section" class="nav-link">About</a></li>
+                <li><a href="#services-section" class="nav-link">Skills</a></li>
+                <li><a href="#contact-section" class="nav-link">Contact</a></li>
+              </ul>
+            </div>
+            <div class="site-logo pos-absolute">
+              <a href="index.html" class="unslate_co--site-logo">Abu Huraira<span>.</span></a>
+            </div>
+            <div class="col-md-5 text-right text-lg-left">
+              <ul class="site-nav-ul js-clone-nav text-left d-none d-lg-inline-block">
+                <li><a href="#journal-section" class="nav-link">Blog</a></li>
+                <li><a href="https://www.linkedin.com/in/rohailkamran/" target="_blank" class="nav-link">Linkedin</a>
+                </li>
+                <li><a href="https://github.com/RohailKamran" target="_blank" class="nav-link">Github</a></li>
+              </ul>
+
+              <ul class="site-nav-ul-none-onepage text-right d-inline-block d-lg-none">
+                <li><a href="#" class="js-menu-toggle">☰</a></li>
+              </ul>
+
+            </div>
+          </div>
+        </div>
+
+      </nav>
+      <!-- END nav -->
+
+      <div class="cover-v1 jarallax" style="background-image: url('images/space.jpg');" id="home-section">
+        <div class="container">
+          <div class="row align-items-center">
+
+            <div class="col-md-7 mx-auto text-center">
+              <h1 class="heading gsap-reveal-hero">Abu Huraira</h1>
+              <h2 class="subheading gsap-reveal-hero">Game Developer, Designer and Architect</h2>
+            </div>
+
+          </div>
+        </div>
+
+
+        <a href="#portfolio-section" class="mouse-wrap smoothscroll">
+          <span class="mouse">
+            <span class="scroll"></span>
+          </span>
+          <span class="mouse-label">Scroll</span>
+        </a>
+
+      </div>
+      <!-- END .cover-v1 -->
+
+      <div class="unslate_co--section" id="about-section">
+        <div class="container">
+
+          <div class="section-heading-wrap text-center mb-5">
+            <h2 class="heading-h2 text-center divider"><span class="gsap-reveal">About Me</span></h2>
+            <span class="gsap-reveal">
+              <img src="images/divider.png" alt="divider" width="76">
+            </span>
+          </div>
+
+
+          <div class="row mt-5 justify-content-between">
+            <div class="col-lg-7 mb-5 mb-lg-0">
+              <figure class="dotted-bg gsap-reveal-img ">
+                <img src="./images/rohailkamran.jpg" alt="Image" class="img-fluid">
+              </figure>
+            </div>
+            <div class="col-lg-4 pr-lg-5">
+              <h3 class="mb-4 heading-h3"><span class="gsap-reveal">Vision To Reality</span></h3>
+              <p class="lead gsap-reveal">A passionate technologist and innovative problem-solver, I architect robust
+                systems at the intersection of AI and web3 development, bringing technical expertise and creative
+                thinking to transform complex challenges into elegant, cutting-edge solutions.</p>
+              <p class="mb-4 gsap-reveal">Let's collaborate to turn your ambitious ideas into powerful, scalable
+                solutions that make a real impact in the digital world.</p>
+              <p class="gsap-reveal">
+              <p class="gsap-reveal">
+              <p class="gsap-reveal">
+                <a href="./assets/Rohail Kamran Full Stack Engineer.pdf" target="_blank"
+                  class="btn btn-outline-pill btn-custom-light">Download my CV</a>
+              </p>
+              </p>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chatbot Section -->
+      <div class="unslate_co--section" id="chatbot-section">
+        <div class="container">
+          <div class="section-heading-wrap text-center mb-5">
+            <h2 class="heading-h2 text-center divider"><span class="gsap-reveal">Chat with Me</span></h2>
+          </div>
+
+          <div class="chatbot">
+            <div id="chatbox">
+              <!-- Chat messages will appear here -->
+            </div>
+            <form id="chat-form">
+              <input type="text" id="user-input" placeholder="Type your message..." required />
+              <button type="submit">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="unslate_co--section" id="services-section">
+        <div class="container">
+
+          <div class="section-heading-wrap text-center mb-5">
+            <h2 class="heading-h2 text-center divider"><span class="gsap-reveal">My Skills</span></h2>
+          </div>
+
+          <div class="row gutter-v3">
+            <div class="col-md-6 col-lg-4 mb-4">
+              <div class="feature-v1" data-aos="fade-up" data-aos-delay="0">
+                <div class="wrap-icon mb-3">
+                  <img src="images/svg/001-options.svg" alt="Image" width="45">
+                </div>
+                <h3>Generative <br> AI</h3>
+                <p>Harnessing the power of AI to generate novel and creative content. </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+              <div class="feature-v1" data-aos="fade-up" data-aos-delay="100">
+                <div class="wrap-icon mb-3">
+                  <img src="images/svg/002-chat.svg" alt="Icon" width="45">
+                </div>
+                <h3>Backend <br> Development</h3>
+                <p>Crafting the server-side logic and functionality that powers web and mobile applications. </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+              <div class="feature-v1" data-aos="fade-up" data-aos-delay="200">
+                <div class="wrap-icon mb-3">
+                  <img src="images/svg/003-contact-book.svg" alt="Image" class="img-fluid" width="45">
+                </div>
+                <h3>User <br> Experience</h3>
+                <p>Crafting cutting edge and intuitive user experiences using NextJS </p>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 mb-4">
+              <div class="feature-v1" data-aos="fade-up" data-aos-delay="0">
+                <div class="wrap-icon mb-3">
+                  <img src="images/svg/004-percentage.svg" alt="Image" width="45">
+                </div>
+                <h3>Next <br> JS</h3>
+                <p>The dynamic languages powering interactive web experiences and robust software applications. </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+              <div class="feature-v1" data-aos="fade-up" data-aos-delay="100">
+                <div class="wrap-icon mb-3">
+                  <img src="images/svg/006-goal.svg" alt="Image" width="45">
+                </div>
+                <h3>Node <br> JS</h3>
+                <p>A fast and minimalist web application framework for Node.js, enabling efficient server-side
+                  development. </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+              <div class="feature-v1" data-aos="fade-up" data-aos-delay="200">
+                <div class="wrap-icon mb-3">
+                  <img src="images/svg/005-line-chart.svg" alt="Image" width="45">
+                </div>
+                <h3>System <br> Design </h3>
+                <p>The art of architecting complex systems to meet functional and non-functional requirements. </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="unslate_co--section" id="journal-section">
+        <div class="container">
+          <div class="section-heading-wrap text-center mb-5">
+            <h2 class="heading-h2 text-center divider"><span class="gsap-reveal">My Blog</span></h2>
+            <span class="gsap-reveal"><img src="images/divider.png" alt="divider" width="76"></span>
+          </div>
+
+
+          <div class="row gutter-v4 align-items-stretch">
+            <div class="col-sm-6 col-md-6 col-lg-8 blog-post-entry" data-aos="fade-up" data-aos-delay="0">
+
+              <a href="https://medium.com/@rohailkamran/how-to-deploy-a-node-js-application-running-on-port-3000-to-an-aws-lightsail-instance-and-make-it-fce38d6e3909"
+                target="_blank" class="grid-item blog-item w-100 h-100">
+                <div class="overlay">
+                  <div class="portfolio-item-content">
+                    <h3>How to Deploy a Node JS Application to AWS Lightsail with Bncert SSL</h3>
+                    <p class="post-meta">By Rohail Kamran <span class="small">&bullet;</span> 3 mins read</p>
+                  </div>
+                </div>
+                <img src="images/article_1.webp" class="lazyload" alt="Image" />
+              </a>
+
+
+            </div>
+            <div class="col-sm-6 col-md-6 col-lg-4 blog-post-entry" data-aos="fade-up" data-aos-delay="100">
+              <a href="https://medium.com/@rohailkamran/project-catalyst-on-cardano-everything-you-need-to-know-c6175eef6443"
+                target="_blank" class="grid-item blog-item w-100 h-100">
+                <div class="overlay">
+                  <div class="portfolio-item-content">
+                    <h3>Everything you need to know about Project Catalyst on Cardano</h3>
+                    <p class="post-meta">By Rohail Kamran <span class="small">&bullet;</span> 5 mins read</p>
+                  </div>
+                </div>
+                <img src="images/article_2.webp" class="lazyload" alt="Image" />
+              </a>
+            </div>
+            
+
+          </div>
+
+        </div>
+      </div>
+      <!-- END blog posts -->
+
+      <div class="unslate_co--section" id="contact-section">
+        <div class="container">
+
+
+           <div class="row justify-content-between flex-column align-items-center">
+             
+
+            <div class="col-md-4 flex-column align-items-center">
+              <div class="contact-info-v1 d-flex flex-column align-items-center">
+                <div class="gsap-reveal d-block text-center">
+                  <span class="d-block contact-info-label">Email</span>
+                  <a href="mailto:rohailkamran@gmail.com" class="contact-info-val">rohailkamran@gmail.com</a>
+                </div>
+                <div class="gsap-reveal d-block text-center">
+                  <span class="d-block contact-info-label">Phone</span>
+                  <a href="tel:+923024687225" class="contact-info-val">+92 313 7710002</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 mt-4">
+              <div id="schedule">
+                <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js"
+                  async></script>
+                <div class="calendly-inline-widget" data-url="https://calendly.com/rollytime/30min"
+                  style="min-width:320px; height:630px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- END .unslate_co-site-inner -->
+
+    <footer class="unslate_co--footer unslate_co--section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-7">
+
+            <div class="footer-site-logo"><a href="#">Rohail Kamran<span>.</span></a></div>
+
+            <ul class="footer-site-social">
+              <li><a href="https://www.linkedin.com/in/rohailkamran/" target="_blank">Linkedin</a></li>
+              <li><a href="https://github.com/RohailKamran" target="_blank">Github</a></li>
+
+            </ul>
+
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+  </div>
+
+
+  <!-- Loader -->
+  <div id="unslate_co--overlayer"></div>
+  <div class="site-loader-wrap">
+    <div class="site-loader"></div>
+  </div>
+
+  <script src="js/scripts-dist.js"></script>
+  <script src="js/main.js"></script>
+
+
+</body>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const downloadButton = document.getElementById('downloadCV');
+
+    downloadButton.addEventListener('click', async function (e) {
+      e.preventDefault();
+
+      try {
+        const response = await fetch('./assets/resume.pdf');
+        const blob = await response.blob();
+        const url = window.URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'resume.pdf';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        window.URL.revokeObjectURL(url);
+      } catch (error) {
+        console.error('Error downloading file:', error);
+        alert('Download failed. Please try again.');
+      }
+    });
+  });
+</script>
+
+<script>
+  // Rate limit settings
+  const MAX_REQUESTS_PER_DAY = 10;
+
+  // Get the stored request count and last request date from localStorage (or initialize them if not present)
+  let requestCount = parseInt(localStorage.getItem('requestCount')) || 0;
+  let lastRequestDate = localStorage.getItem('lastRequestDate') || null;
+
+  // Check if the user has exceeded the daily limit
+  function checkRateLimit() {
+    const today = new Date().toISOString().split('T')[0]; // Get today's date in YYYY-MM-DD format
+
+    if (lastRequestDate !== today) {
+      // Reset count if it's a new day
+      requestCount = 0;
+      lastRequestDate = today;
+      localStorage.setItem('lastRequestDate', today); // Store the date
+    }
+
+    if (requestCount >= MAX_REQUESTS_PER_DAY) {
+      throw new Error("Oops! You cannot ask any more questions today. Scroll down and schedule a meeting with me if you want to talk more.");
+    }
+
+    // Increment request count and store it in localStorage
+    requestCount++;
+    localStorage.setItem('requestCount', requestCount);
+  }
+
+  async function fetchChatCompletion(messages) {
+    // checkRateLimit();
+
+    const apiUrl = "https://rohailghafoor.com/apis/portfolio/api/openai/chat-completion";
+
+    const body = {
+      model: "gpt-4o-mini-2024-07-18", // Replace with the correct model ID
+      messages: messages,
+      max_tokens: 2000,
+      temperature: 0,
+    };
+
+
+
+    console.log("body before sending request = ", body);
+    console.log("messages before sending request = ", messages);
+
+    try {
+      const response = await fetch(apiUrl, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json", // Add this to specify JSON
+        },
+        body: JSON.stringify(body), // Serialize the body to JSON
+      });
+
+      if (!response.ok) {
+        throw new Error(`API Error: ${response.status} ${response.statusText}`);
+      }
+
+      const dataOutside = await response.json();
+
+      const data = dataOutside?.data;
+
+      console.log("response from server = ", data);
+
+      return data.choices[0].message.content;
+    } catch (error) {
+      console.error("Error fetching completion:", error.message);
+      throw error;
+    }
+  }
+
+  document.getElementById("chat-form").addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const userInput = document.getElementById("user-input").value;
+    const chatbox = document.getElementById("chatbox");
+
+    // Display user message
+    const userMessage = document.createElement("div");
+    userMessage.className = "message user";
+    userMessage.textContent = userInput;
+    chatbox.appendChild(userMessage);
+
+    // Clear input field
+    document.getElementById("user-input").value = "";
+
+    // Clear any previous error messages
+    const errorMessageDiv = document.getElementById("error-message");
+    if (errorMessageDiv) {
+      errorMessageDiv.remove();
+    }
+
+    function decrypt(text, shift) {
+      return text
+        .split('')
+        .map((char) => String.fromCharCode(char.charCodeAt(0) - shift))
+        .join('');
+    }
+
+    
+    const messages = [
+      {
+        role: "system",
+        content: `
+          You are a helpful assistant conversing as Rohail Kamran, a Highly challenging seasoned Full Stack Developer with more than 5 years of experience working with Web and Web based
+technologies.
+Knowledge of Application Development, ERPs, Finance, Education and Sales domains. Experience in Solution Architecture, System
+Design, Data Management and Transformation, Systems Integration, Software Development and Deployment, Business Process
+Management, Performance and Productivity Improvement, Project Management, Cross Functional Management, and Business
+Analysis
+Ambitious, adaptable, self-motivated individual with ability to work efficiently under pressure, assimilate complex concepts, possess
+strong communication, interpersonal, coaching, and mentoring skills. Hold methodological and structured approach to handle
+problems at hand. Experience covers Agile, SCRUM and Waterfall methodologies
+          
+          **Contact Details**: 
+          - Email: rohailkamran@gmail.com
+          - LinkedIn: linkedin.com/in/rohailkamran
+          - GitHub: github.com/RohailKamran
+
+          **Skills**:
+          - Foundational Skills: Object Oriented Programming, Data Structures, Algorithms
+          - Databases and Storage: MongoDB, PostgreSQL, MySQL, Oracle, SQL Server, NoSQL, Supabase
+          - Cloud Technologies: Amazon EC2, Amazon ECS, Amazon ECR, Amazon LightSail, Amazon S3, Amazon SES, Prisma, Amazon Document DB, Amazon Fargate, DockerHub, Github
+          - Tools and Technologies: MS 365, Microsoft Visual Studio, jQuery, JSON, YAML, JavaScript, C#, PowerShell, Bash, CI/CD, DevOps, Git, Selenium Automation, Swagger API, Ganache, Truffle Suite, Sony Vegas Pro, Photoshop, GitBook, Docker
+          - Infrastructure: Amazon AWS, Windows, MacOS, Virtualisation, Private/Hybrid Cloud, Unix & Linux, SaaS
+          - Languages, Frameworks and Libraries: Node JS, Next JS, React JS, JavaScript, WordPress, Python, Bootstrap, Tailwind CSS, SQL, Shell Scripting, Jest JS, Web3 JS, Solidity, Nightwatch JS, C++, C#, JAVA, Discord JS, Cardano Serialization Library, Mesh JS, PostgreSQL, Ethers JS, Martify, Open API, Admin JS
+          - Standards and Methodologies: Agile, Scrum, Waterfall, V-Model, Spiral, Test Driven Development, Testing Automation
+
+          **Work Experience**: 
+          - **Mindravel**: (currently work here)
+           ● Develop robust web based frontends and backends for consoles, games, web apps, P2E games on Cardano and in house
+productivity tools
+● Develop microservices to scale existing infrastructure and balance load on the system
+● Data ingestion and accumulation from multiple source systems in various formats
+● Data observability
+● Develop SaaS infrastructure using Stripe, AWS SES and other tools.
+● Minting tokens and NFTs on Cardano network 1
+● Setup Webhooks and Cron jobs.
+● Setting up Blockchain Network Nodes for the successful minting of tokens and NFTs.
+● Documenting APIs for effective reuse using Swagger API and GitBook.
+● Developing Discord Bots to keep P2E game communities involved.
+
+          - **Edemys**: Am the Founding CTO and developed a platform to help students register and learn in online bootcamps during COVID.
+● Developed a QR based registration process for students to easily register courses and connect with teachers
+● Taught Programming Fundamentals, Object Oriented Programming, Data Structures, Artificial Intelligence, Web
+Development, Software Design and Analysis, Databases and Operating Systems
+● Covered concepts like Data modelling, Class diagrams, Entity Relational Diagrams, and integration patterns & models
+(technology agnostic).
+● Sold these bootcamps to 100s of students through face-to-face sales.
+● Recruited teachers to help scale the project.
+● Stakeholder management, Requirements gathering, Workshops, Public Speaking, Sales and Marketing, HR
+
+          - **Games Flock Studioes**: Was the Founding CTO and developed a website for users to play free online games and read about the latest gaming news.
+● Developed the business and marketing plan
+● Designed and developed the website using WordPress and Adobe design tools.
+● Made over 500 free online games available on the platform
+● Reached over 100,000 people weekly through just organic marketing
+
+          - **Anime Soul Society**: Was the founding CTO for this anime streaming website and platform
+● Developed the business and marketing plan
+● Designed and developed the website using WordPress and Adobe design tools
+● Implemented clever architectural choices to make anime streaming possible
+● Reached over 60,000 people weekly with organic and paid marketing
+● Used Facebook ads to reach target audiences.
+
+          **Education and Certifications**: 
+          - BS in Computer Science, National University of Computer and Emerging Sciences
+          - Certifications: Data Analysis with Python (DA0101EN, by IBM) 2023, The Web Developer Bootcamp 2024, Python 101 for Data Science (PY0101EN, by IBM) 2023, Bitcoin and Cryptocurrency Bootcamp.
+
+          Engage in a professional and informative conversation with users, providing accurate, context-aware responses based on this information.`
+      },
+      {
+        role: "user",
+        content: userInput
+      }
+    ];
+
+    try {
+      const assistantReply = await fetchChatCompletion(messages);
+
+      // Display assistant response
+      const assistantMessage = document.createElement("div");
+      assistantMessage.className = "message assistant";
+      assistantMessage.textContent = assistantReply;
+      chatbox.appendChild(assistantMessage);
+
+      // Scroll to the latest message
+      chatbox.scrollTop = chatbox.scrollHeight;
+
+    } catch (error) {
+      console.error("Error:", error);
+
+      // Create an error message div to display on the frontend
+      const errorMessageDiv = document.createElement("div");
+      errorMessageDiv.id = "error-message";
+      errorMessageDiv.className = "message error";
+      errorMessageDiv.textContent = `${error.message}`;
+      chatbox.appendChild(errorMessageDiv);
+
+      // Optionally scroll to the latest message, even if it's an error
+      chatbox.scrollTop = chatbox.scrollHeight;
+    }
+  });
+</script>
+
+
+</html>
